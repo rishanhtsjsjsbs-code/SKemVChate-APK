@@ -1,0 +1,11 @@
+{
+  "appId": "com.skemvchate.app",
+  "appName": "С КЕМ В ЧАТЕ",
+  "webDir": "www",
+  "server": {
+    "url": "https://dating-production-1d2de2d0.up.railway.app",
+    "androidScheme": "https",
+    "allowNavigation": ["dating-production-1d2de2d0.up.railway.app", "telegram.org", "*.telegram.org"]
+  },
+  "android": { "allowMixedContent": false }
+}
